@@ -11,3 +11,6 @@ print("hoy es: ", fecha_hora) #la hora y la fecha a la que realize esta tarea fu
 #usando el modulo datetime, que nos devuelve la fecha y hora actual con la función now().
 #y usando date.today(), con la funcion today() para imprimir solamente la fecha actual.
 #tambien se le puede dar formato a la fecha y hora usando strftime() para obtener la fecha y hora en el formato y orden que #queramos.
+
+#est5as lineas las agrego yo, estudiante del curso
+print("A ver comó resuelvo las colisiones???")
