@@ -11,3 +11,5 @@ print("hoy es: ", fecha_hora) #la hora y la fecha a la que realize esta tarea fu
 #usando el modulo datetime, que nos devuelve la fecha y hora actual con la función now().
 #y usando date.today(), con la funcion today() para imprimir solamente la fecha actual.
 #tambien se le puede dar formato a la fecha y hora usando strftime() para obtener la fecha y hora en el formato y orden que #queramos.
+# Felicitaciones, vas avanzando en el mundo GIT!!! Ahora vas a tener que resolver un merge de estas lineas y las tuyas. Hacé que se conserven ambas, resolvé el merge, commitealo y pushealo.
+print("Esto se está poniendo más que interesante!!!!")
