@@ -8,3 +8,4 @@ palabra = cadena.split()
 print(palabra[0])  
 #puse los dos ejemplos para ver si funcionaban bien, disculpen.
 
+# Martu: Genial!!! :)
