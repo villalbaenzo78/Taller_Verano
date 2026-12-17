@@ -9,7 +9,7 @@
 
 #aca rehago el ejercicio lueego de investigar la funcion que se utiliza en este caso que es index()
 lista = [56, 45 ,4, 9, 2, 100, 34, 1 , 88, 12, 5]
-elemento = 100
+elemento = 4
 
 if elemento in lista:
     indice = lista.index(elemento)
@@ -17,6 +17,6 @@ if elemento in lista:
 else:
     print("El elemento no está en la lista")
 
-
+# Martu: Impecable!
 
 

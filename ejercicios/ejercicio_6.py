@@ -11,3 +11,5 @@ lista.reverse()
 print(lista)  
 
 # También existe reversed(lista), que devuelve un iterador sin modificar la lista original.
+
+# Martu: Excelente!!!
