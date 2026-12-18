@@ -12,3 +12,5 @@ if len(palabra2) >= 6:
 else:
     print("Longitud inválida")
 
+# Martu: Genial!! como TODO bonus (por si estás aburrido...) te propongo que, en vez de tener dos bloques de código para cada palabra, hagas 
+# una lista de palabras sobre la que puedas ir iterando y ver si cada uno de sus elementos tiene longitud válida. :)

@@ -6,8 +6,10 @@ if numero == 0:
 else:
     while numero > 0 and numero % 10==0:         
         ceros_al_final +=1 
-        numero //=10 
+        numero //= 10 
 print(ceros_al_final)
 #se hace un bucle que se repite mientras el numero sea mayor a 0 y el ultimo digito del numero sea 0
 #se suma uno cada que se detecta un 0
 #y por ultimo se divide el numero entre 10 para eliminar el ultimo digito y seguir contando los ceros al final
+
+# Martu: Excelente! 
