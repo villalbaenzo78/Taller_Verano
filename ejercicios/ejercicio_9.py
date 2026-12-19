@@ -23,3 +23,5 @@ for palabra in palabras:
         print(f"{palabra}: Longitud válida")
     else:
         print(f"{palabra}: Longitud inválida")
+
+# Martu: Excelente!!

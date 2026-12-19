@@ -10,8 +10,12 @@ print(resultado)
 
 nums2 = [10, 20, 30, 40, 50, 60, 70 ,80, 90, 100]
 N2 = 4
-def desplazar_izquierda_en_sitio(lista, n):
+def desplazar_izquierda_en_sitio(lista, n): # NOTE (Martu): Contenido de la próxima clase... :)
     lista[:] = lista[n:] + lista[:n]
+    # Martu: Como vos bien decís, en este caso la función modifica la lista original, pero también podría devolver la lista modificada, 
+    # para hacer eso, hacemos "return lista".
 
 desplazar_izquierda_en_sitio(nums2, N2)
 print(nums2)  
+
+# Martu: Geniales ambas soluciones!

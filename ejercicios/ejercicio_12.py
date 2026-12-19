@@ -19,6 +19,12 @@ for i in range(len(impares_rec)):
     original += pares_rec[i] + impares_rec[i]   #intercala uno de pares y uno de impares usando "for".
 if len(pares_rec) > len(impares_rec):
     original += pares_rec[-1]   #si sobró un caracter en pares_rec (osea unalongitud impar) lo agregamos al final.
+    # NOTE (Martu): Acá podrías usar .append() sin problema!
 print("cadena original: ", original)
 
 #este si que costo estuvo medio dificil, estuve un buen rato
+
+# Martu: Muy bien resuelto! Quizás es un poco complejo el ejercicio de pensar en desordenar una estructura de datos para luego reconstruirla... 
+# Lo que te puedo recomendar, es que siempre dividas los problemas en subproblemas, y que, usando lenguaje natural, plantees una solución
+# paso a paso. Es la manera en la que, por lo menos yo, suelo abordar problemas complejos (y no solo en robótica :) ). Verbalizar las soluciones
+# también es muy útil, recomiendo muuuuuuchísimo el uso de cuadernos!!!!! :)
