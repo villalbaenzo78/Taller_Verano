@@ -5,7 +5,7 @@
 #Ejemplo: "ABC123CBA" → True.
  #Ejemplo: "ABC121CBA" → False.
 
-cadena= "mes345sem"
+cadena= "mes345Sem"
 longitud= len(cadena)==9
 
 primeros_tres= cadena[:3]
@@ -26,3 +26,5 @@ print(
     and cadena[:3] == cadena[-3:][::-1]
     and len(set(cadena[3:6])) == 3  #aqui set() verifica que no hayan repetidos, y si lo hay los elimina dejando uno, llo cual incumple la regla de tres caracteres distintos.
 )
+
+# Martu: Muy bien!! Ambas maneras son válidas, pero es verdad que la segunda es un poco más clara

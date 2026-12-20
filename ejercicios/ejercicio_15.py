@@ -9,7 +9,7 @@
 
 mapa = {(0, 0): "libre", (1, 0): "obstaculo", (2, 0): "libre", (0, 1): "victima",(1, 1): "libre", }
 x, y = 0, 0  # Posición actual
-dx, dy = 1, 1 #para que el robotito se mueva hay que modificar estos valores.
+dx, dy = 1, 0 #para que el robotito se mueva hay que modificar estos valores.
 
 destino=(x + dx, y + dy)  #Calculo coordenadas de destino x + dx por un lado y y + dy por el otro lado
 contenido_del_destino= mapa.get(destino, "desconocido")  #Obtengo el contenido de la posición destino, si no existe devuelve "desconocido"
@@ -22,3 +22,6 @@ print("zona explorada: ", explorado)
 print("puede desplazarse: ", puede_avanzar)
 
 #parecia ser el mas complicado pero resulto no serlo tanto al final jaja
+
+# Martu: Muy bien!! Este ejercicio plantea un problema más realista sobre la navegación de un robot, pero no es complejo si entendés 
+# cada paso que hay que hacer antes de llegar a la solución!!!
