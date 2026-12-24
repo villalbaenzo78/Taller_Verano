@@ -15,12 +15,11 @@ while num != adiv_num:
  adiv_num=int(input("trata de adivinar el numero secreto entre 1 y 100, ingresa el numero: "))
  
  if adiv_num < num:
-    print("el numero secreto es mayor.")
+    print("el numero secreto es mayor.") # NOTE (Martu): Acá, restale un espacio al código, así te queda bien indentado (4 espacios)
  elif adiv_num > num:
-    print("el numero secreto es menor.")
+    print("el numero secreto es menor.") # NOTE (Martu): Acá también, restale un espacio al código, así te queda bien indentado (4 espacios)
  intentos+=1
 
 print("numero acertado!!!, la cantidad de intentos fue: ", intentos)
 
-    
-    
+# Martu: Excelente!! Lo único para revisar es la indedntación :)

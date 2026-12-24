@@ -5,10 +5,12 @@
 #Resultado:
 #{"robot": 5, "sensor": 6, "pala": 4, "motor": 5}
 
-palabras = ["osskibot", "messi", "pala", "computadora", "mate", "programacion"]
+palabras = ["o", "messi", "pala", "computadora", "mate", "programacion"]
 longitudes = {}
 for palabra in palabras:
     longitudes[palabra] = len(palabra)
 
 print(longitudes)
 #aca use el bucle for para que pase por todas las palabras de la lista y que a cada una le asigne su longitud, y despues la imprimo
+
+# Martu: Excelente!!
