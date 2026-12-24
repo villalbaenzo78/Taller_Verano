@@ -19,3 +19,5 @@ print("y las diferencia entre ellas: ",diferencias)
 #este estuvo bueno, me parecio a cuando programo mis robots, al que bueno el mismo constantemente tiene que andar
 #evaluando las diferencias de distancia que hay entre diferentes medidas que va tomando, para que tome aparte las deciciones
 #de que hacer
+
+# Martu: Muy bien!! Este ejercicio muestra de manera bastante sencilla operaciones que se suelen hacer en la práctica :)
