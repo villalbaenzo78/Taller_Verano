@@ -26,3 +26,5 @@ print("cantidad de operaciones realizadas: ",oper_reali)
 
 #la conjetura de collatz es un problema matematico que me parece muy interezante, porque al dia de hoy 
 #no está demostrado si absolutamente todo entero positivo termina cayendo en 1
+
+# Martu: Excelente!! Es un problema interesante...

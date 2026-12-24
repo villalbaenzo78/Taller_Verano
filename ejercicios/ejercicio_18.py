@@ -21,6 +21,10 @@ while num != adiv_num:
     intentos += 1
 
 print("numero acertado!!!, la cantidad de intentos fue: ", intentos)
-# Martu: Excelente!! Lo único para revisar es la indedntación :) 
+# Martu: Excelente!! Lo único para revisar es la indentación :) 
 
 #asi profe?? 
+
+# Martu: Casi. Fijate que el VSC te marca una línea blanca dentro de cada bloque de código (bucle o condición) cada vez que el código de un
+# bloque no está correctamente indentado... :). La indentación correcta sería de 4 espacios a partir del inicio del bloque de código (while, 
+# if, elif, else).

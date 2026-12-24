@@ -41,4 +41,8 @@ for paso in range (1, 21):
     #a programar robots de sumo o laberinto y tener que imprimir la salida y que hace el robot
     #por el monitor serie
 
-    #profe consulta, prefiere que cada ejercicio los siga poniendo en esta  misma carpeta asi como estan ahora? o que los divida en carpetas a como ustedes dan los ejercicios? osea en una carpeta ejercicios del 1 al 10, y luego otra carpetas del 11 al 15 y etc?.
+    #profe consulta, prefiere que cada ejercicio los siga poniendo en esta  misma carpeta asi como estan ahora? o que los divida en carpetas a como ustedes 
+    # dan los ejercicios? osea en una carpeta ejercicios del 1 al 10, y luego otra carpetas del 11 al 15 y etc?.
+
+# Martu: Excelente!! Me gusta mucho que hayas simplificado la lógica de decisiones del robot. Con respecto a tu consulta, yo prefiero que los separes 
+# en carpetas por tandas de ejercicios, pero no es obligatorio!!!
