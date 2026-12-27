@@ -11,4 +11,4 @@ def formato_correcto(texto):
 
     return texto
 print(formato_correcto("esto es un ejemplo"))   
-print(formato_correcto("esto es tambien es unejemplo."))  
+print(formato_correcto("esto es tambien es un ejemplo."))  
