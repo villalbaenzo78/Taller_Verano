@@ -21,3 +21,5 @@ print(segundaAparicion("Esto es una estatua", "es"))
 print(segundaAparicion("Esto es una estatua", "motor"))  
 
 #este si me costo un poco mucho.
+
+# Martu: Muy bien resuelto!!

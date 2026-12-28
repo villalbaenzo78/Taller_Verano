@@ -11,7 +11,9 @@ def mas_cercano(numeros, objetivo):
             mejor = numero
     return mejor
 
-print(mas_cercano({2, 4, 7, 13, 19, 25, 32}, 11))  
+print(mas_cercano({2, 4, 7, 13, 19, 25, 32}, 111))  
 #recorre el conjunto y calcula la distancia de cada número al objetivo usando abs(). Voy guardando el que 
 #tenga la distancia más chica y al final lo devuelvo con return.
 #si hay empate, uso < y asise queda con el primero que encontró.
+
+# Martu: Impecable

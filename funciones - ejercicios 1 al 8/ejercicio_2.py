@@ -11,3 +11,5 @@ def contar_puntos_iniciales(texto):
 
 print(contar_puntos_iniciales(".......messi"))  
 print(contar_puntos_iniciales("...hola.como.tan?"))    
+
+# Martu: Muy bien!!

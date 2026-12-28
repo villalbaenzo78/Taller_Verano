@@ -12,3 +12,5 @@ def formato_correcto(texto):
     return texto
 print(formato_correcto("esto es un ejemplo"))   
 print(formato_correcto("esto es tambien es un ejemplo."))  
+
+# Martu: Muy bien!! Como TODO, resolvé los casos en los que la cadena tiene varios espacios y/o puntos al inicio o al final.

@@ -3,7 +3,7 @@
 # {"prod":"leche", "pre": 90}, {"prod":"carne", "pre": 300}]->[{"prod":"pan", "pre": 100}, {"prod":"carne", "pre": 300}]
 
 def masCaros(m, dics):
-    copia = dics.copy()  #creo una copia para evitar efectos colaterales sobre listas mutables
+    copia = dics.copy()  #creo una copia para evitar efectos colaterales sobre listas mutables # NOTE (Martu): Genial! :)
     resultado = []
 
     for _ in range(m):
@@ -32,3 +32,6 @@ productos = [
 print(masCaros(2, productos))
 
 #al final no me costo tanto como esperaba, meu deus
+
+# Martu: Excelente!! No es tan complejo el ejercicio, aunque yo en su momento no lo pude resolver, creo que me faltaban un 
+# par de amiguitos/asistentes... :)

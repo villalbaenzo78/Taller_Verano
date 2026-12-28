@@ -12,3 +12,5 @@ def dividir_en_pares(texto):
 
 resultado = dividir_en_pares("yo puedo armar un robot")
 print(resultado)
+
+# Martu: Excelente!

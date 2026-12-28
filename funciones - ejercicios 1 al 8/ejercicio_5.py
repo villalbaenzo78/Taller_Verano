@@ -9,3 +9,5 @@ def invertir_palabras(texto):
     return " ".join(invertidas)
 
 print(invertir_palabras("aver si funciona :)"))
+
+# Martu: Genial!!! 
