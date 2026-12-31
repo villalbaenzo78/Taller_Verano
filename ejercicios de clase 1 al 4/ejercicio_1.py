@@ -22,3 +22,5 @@ perro1.mostrar_datos()
 perro1.felizCumple()#depue del cumpleaños muestro sus datos otra vez asi se ve que cumplio un año
 
 perro1.mostrar_datos()
+
+# Martu: Bien!!

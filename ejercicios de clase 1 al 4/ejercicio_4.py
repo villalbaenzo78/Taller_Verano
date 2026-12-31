@@ -40,8 +40,8 @@ class RobotLucha:
             return False
 
 
-r1 = RobotLucha(9)
-r2 = RobotLucha(5)
+r1 = RobotLucha(5)
+r2 = RobotLucha(9)
 
 print(r1.fuerza)      
 print(r2.fuerza) 
@@ -50,3 +50,5 @@ print(r1.luchar(r2))
 
 print(r1.fuerza)       
 print(r2.vivo)    
+
+# Martu: Muy bien!! Como TODO, podrías tambier disminuir la fuerza del robot que pierde en la misma cantidad que la del ganador.
