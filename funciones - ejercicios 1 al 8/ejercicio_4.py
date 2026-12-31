@@ -20,3 +20,5 @@ print(formato_correcto("   ...   "))
 
 # Martu: Muy bien!! Como TODO, resolvé los casos en los que la cadena tiene varios espacios y/o puntos al inicio o al final.
 #lito
+
+# Martu: Excelente!
