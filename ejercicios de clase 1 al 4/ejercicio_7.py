@@ -25,7 +25,80 @@
 
 #h) Fuera de la clase, crear la función caminoSeguro(puntos, zonas), que recibe una lista de tuplas (x, y) y una lista de círculos, y devuelve 
 #el primer punto peligroso del camino. Si todos son seguros, devuelve None.
+
 #Ayuda: conviene dibujar los tres casos del punto f en papel antes de programarlos.
 
+import math
+class Circulo:
+    def __init__(self, x, y, radio):
+        self.x= x
+        self.y= y
+        self.radio= radio
 
+    def area(self):
+        return math.pi * (self.radio ** 2)
 
+    def perimetro(self):
+        return 2 * math.pi * self.radio
+
+    def escalar(self, factor):
+        self.radio= self.radio * factor
+
+    def distancia(self, x, y):
+        dx= self.x - x
+        dy= self.y - y
+        return math.sqrt(dx ** 2 + dy ** 2)
+
+    def contienePunto(self, x, y):
+        return self.distancia(x, y) <= self.radio
+
+    def relacion(self, otroCirculo):
+        d= self.distancia(otroCirculo.x, otroCirculo.y)
+        suma_radios= self.radio + otroCirculo.radio
+        dif_radios= abs(self.radio - otroCirculo.radio)
+
+        if d > suma_radios:
+            return "separados"
+        elif d <= dif_radios:
+            return "uno dentro del otro"
+        else:
+            return "se tocan"
+
+def esSeguro(x, y, zonas):
+    for zona in zonas:
+        if zona.contienePunto(x, y):
+            return False
+    return True
+
+def caminoSeguro(puntos, zonas):
+    for punto in puntos:
+        x= punto[0]
+        y= punto[1]
+        if not esSeguro(x, y, zonas):
+            return punto
+    return None
+
+# nuevamente hagop las pruebas
+z1 = Circulo(0, 0, 5)
+z2 = Circulo(20, 0, 5)
+z3 = Circulo(1, 0, 1)
+
+print(f"Area z1: {z1.area():.2f}")
+print(f"Perimetro z1: {z1.perimetro():.2f}")
+print(f"Distancia z1 a (3, 4): {z1.distancia(3, 4):.2f}")
+print("z1 contiene (5, 0) [borde]:", z1.contienePunto(5, 0))
+print("z1 contiene (6, 0):", z1.contienePunto(6, 0))
+print("Relacion z1 y z3:", z1.relacion(z3))  
+
+z4 = Circulo(8, 0, 5)
+print("Relacion z1 y z4:", z1.relacion(z4))  
+z1.escalar(2)
+print(f"Nuevo radio z1: {z1.radio:.2f}")
+zonas = [z1, z2]
+print("Es seguro (15, 0):", esSeguro(15, 0, zonas))
+camino = [(15, 0), (12, 0), (2, 0), (18, 0)]
+print("Primer punto peligroso:", caminoSeguro(camino, zonas))
+
+#tomando una recomendacion que me diste anteriormente. los .2f son parq que me de el numero con solo dos decimales, asi no me 
+#da los 800 numeros decimales.
+#este me costo un toque menos que el punto anterior.
