@@ -102,3 +102,5 @@ print("Primer punto peligroso:", caminoSeguro(camino, zonas))
 #tomando una recomendacion que me diste anteriormente. los .2f son parq que me de el numero con solo dos decimales, asi no me 
 #da los 800 numeros decimales.
 #este me costo un toque menos que el punto anterior.
+
+# Martu: Excelente!!

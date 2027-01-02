@@ -36,8 +36,8 @@ class RobotLucha:
     def __init__(self, nombre, tipo, fuerza):
         self.nombre= nombre
         self.tipo= tipo
-        if fuerza < 1:
-            self.fuerza= 1
+        if fuerza < 1: # NOTE (Martu): Podés usar las funciones max y min para simplificar esto!
+            self.fuerza= 1 # NOTE (Martu): Este '1' está hardcodeado, es más prolijo poner RobotLucha.fuerzaMinima = 1 y llamar al atributo
         elif fuerza > self.fuerzaMaxima:
             self.fuerza= self.fuerzaMaxima
         else:
@@ -108,20 +108,25 @@ def torneo(robots):
 #si hacemos ue RobotLucha.fuerzaMaxima = 20 cambia la regla para todos los robots que lean RobotLucha.fuerzaMaxima, pero si solo cambiamos r1.fuerzaMaxima = 20 No cambia a los demás robots; crea un atributo propio solo en r1 y de ahora en adelante ese siempre leeria 20 y los demas robotos cualquier otro valor
 
 #en los puntos anteriores hice las pruebas del codigo  poniendolo a ejecutar y tal, pero debia hacerlo? creo que me re mande de cabeza.
+# Martu: Está perfecto que dejes las pruebas escritas!! Es más, me simplifica un poco la vida.
 #porque no lo decia el enunciado digamos si me adelante con eso perdon, pero si debia hacerlo lo hago con este tambien? o las pruebas debian hacerlas ustedes?.
 
 #en todo cado con esto lo probe
 
-#r1 = RobotLucha("Ignis", "fuego", 7)
-#r2 = RobotLucha("Aqua", "agua", 6)
-#r3 = RobotLucha("Leaf", "planta", 8)
-#r4 = RobotLucha("Pyro", "fuego", 6)
+r1 = RobotLucha("Ignis", "fuego", 7)
+r2 = RobotLucha("Aqua", "agua", 6)
+r3 = RobotLucha("Leaf", "planta", 8)
+r4 = RobotLucha("Pyro", "fuego", 6)
 
-#print("Poder r1 vs r3 (ventaja fuego->planta):", r1.poder(r3))
-#print("Mismo robot:", r1.luchar(r1))
+print("Poder r1 vs r3 (ventaja fuego->planta):", r1.poder(r3))
+print("Mismo robot:", r1.luchar(r1))
 
-#ganador_torneo = torneo([r1, r2, r3, r4])
-#if ganador_torneo is not None:
-#    print("Campeon:", ganador_torneo.nombre, "| Victorias:", ganador_torneo.victorias, "| Fuerza:", ganador_torneo.fuerza)
-#else:
-#    print("No quedo campeon (None)")
+r3.agregarFuerza(3)
+
+ganador_torneo = torneo([r1, r2, r3, r4])
+if ganador_torneo is not None:
+   print("Campeon:", ganador_torneo.nombre, "| Victorias:", ganador_torneo.victorias, "| Fuerza:", ganador_torneo.fuerza)
+else:
+   print("No quedo campeon (None)")
+
+# Martu: Muy bien!! Ver comentarios para concretizar aún más el código!! :)

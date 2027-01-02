@@ -171,5 +171,10 @@ sobrantes_extra = repartirComida(perros, 10)
 print("Sobrantes extra (nadie tiene hambre):", sobrantes_extra)
 
 #el enunciado no pedia probarlo pero bueno necesitaba saber que funcionaba, peldon
-#se complica cada vez mas esto aca si tuve que usar la IA para que me explique unas cosas, en la parte de repartir comida le pedi 
-#que me explique como podria hacerlo por que ya se me estaba complicando mucho y no lograba entenderlo. perdon profe 😔😔
+#se complica cada vez mas esto aca si tuve que usar la IA para que me explique unas cosas, en la parte de 
+# repartir comida le pedi que me explique como podria hacerlo por que ya se me estaba complicando mucho y no lograba entenderlo. 
+# perdon profe 😔😔
+
+# Martu: El ejercicio está muy bien resuelto, no hay problema en pedirle ayuda a la IA!! También, se puede pedir ayuda por el 
+# canal de curso_verano. Lo que sí te recomiendo es que, para evitar hardcodear, definas los límites de rangos (hambre, energía)
+# a nivel de clase, para hacer que el código sea más flexible y compacto.

@@ -97,3 +97,5 @@ luna.mostrar()
 
 #dios este si estuvo complicado y largo sjsjsjsj
 
+# Martu: Excelente!!! Creo que los demás ejercicios son más complicados... :)
+
